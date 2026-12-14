@@ -132,17 +132,25 @@ Abaixo de 60 min não há necessidade fisiológica de carboidrato durante a prov
 - **Diretriz de longões (20/11/2026):** o atleta já tolera 80-100 g/h. Nos longões de 75 min ou mais, manter **80-90 g/h** para conservar a adaptação intestinal, sem cafeína. A progressão até a maratona passa a ser por intensidade (taxa cheia nos blocos em ritmo de prova), sódio (teste de taxa de suor) e cafeína (só em 2-3 simulações perto da prova).
 - Depois do 15K e do 21K preparatórios, recalibrar os paces de referência com os resultados reais e registrar cada prova em `provas/`.
 
-## Sódio nos treinos de verão (definido em 14/12/2026, após o teste de suor)
+## Sódio nos treinos de verão (definido em 14/12/2026, após o teste de suor; revisado no mesmo dia)
 
-Taxa de suor medida: **~2,0 l/h a ~28°C**. A concentração de sódio no suor varia de ~0,2 a 2 g/l entre pessoas, então a perda provável é de ~1-2 g/h. Não é preciso repor tudo durante o treino: a meta é cobrir **~50-60% da perda**, o que dá **~800-1.000 mg de sódio por hora** nos treinos longos no calor.
+Taxa de suor medida: **~2,0 l/h a ~28°C**. A concentração de sódio no suor varia de ~0,2 a 2 g/l entre pessoas, então a perda provável é de ~1-2 g/h.
 
-| Treino (no calor, ≥ 25°C) | Água | Sódio total/h | Como chegar lá |
-|---|---|---|---|
-| < 75 min | à vontade, ~500 ml | — | Sem gel e sem sódio extra. Refeição salgada depois |
-| 75-120 min | 750-1.000 ml/h | ~600-800 mg/h | Géis **E** (300 mg) no lugar do D em todas as doses, mais 1 cápsula de sal ou água com pastilha de eletrólito na garrafa |
-| ≥ 2h | 750-1.000 ml/h | ~800-1.000 mg/h | Cronograma de géis com E onde houver D, mais **~400-500 mg/h extras** (cápsulas ou isotônico) |
+**Decisão do atleta:** repor sódio **só pelos géis**, sem cápsula de sal nem isotônico. Os géis com mais sódio por grama de carboidrato são o **E** (40 g / 300 mg) e o **A** (25 g / 200 mg). Usar os dois alternados é o que dá mais sódio dentro da faixa de carboidrato que o atleta já tolera (80-100 g/h).
 
-- **Progressão:** começar com ~300 mg/h extras num treino de 75-120 min. Se não houver desconforto gástrico nem sede excessiva, subir para o alvo cheio nos longões de 2h ou mais.
-- **Controle:** pesar-se sem roupa antes e depois de alguns longões. A meta é terminar com perda **< 2-3% do peso** (< ~1,6-2,4 kg). Perder **menos peso do que bebeu** indica excesso de água, e aí é preciso reduzir.
-- **Sinais de sódio baixo:** cãibras no fim, dor de cabeça, náusea ou inchaço nas mãos depois do treino. Se aparecerem, reveja a dose (e a água).
-- **Maratona de Porto Alegre:** **não transpor estes números para a prova.** A taxa de suor em clima ameno ou frio deve ser bem menor. Repetir o teste numa manhã fresca (abril/maio) antes de definir o sódio da prova.
+**Regra padrão para treinos ≥ 75 min no calor: um gel a cada ~20 min, alternando E → A → E → A…, começando aos ~15 min.**
+Isso dá **~95 g/h de carboidrato** e **~750 mg/h de sódio**, sem cafeína. A reposição fica abaixo da perda (~35-75%, conforme o teor de sódio do suor), mas é o máximo possível só com gel sem passar da tolerância de carboidrato. Completar o sódio com refeições salgadas antes e depois do treino.
+
+| Duração | Cronograma | Carbo | Sódio | Água |
+|---|---|---|---|---|
+| < 75 min | sem gel | — | — | à vontade (~500 ml) |
+| 80 min | 15 E · 35 A · 55 E | 105 g (~79 g/h) | 800 mg (~600 mg/h) | ~1,0-1,3 l no total |
+| 90 min | 15 E · 35 A · 55 E · 75 A | 130 g (~87 g/h) | 1.000 mg (~670 mg/h) | ~1,1-1,5 l |
+| 2h | 15 E · 35 A · 55 E · 75 A · 95 E · 115 A | 195 g (~97 g/h) | 1.500 mg (~750 mg/h) | ~1,5-2,0 l |
+| > 2h | seguir a alternância a cada 20 min | ~95 g/h | ~750 mg/h | 750-1.000 ml/h |
+
+- **Água:** 150-200 ml a cada gel, mais goles entre um gel e outro, para chegar a **750-1.000 ml/h**.
+- **Treinos com simulação de cafeína:** trocar um A pelo **B** (mesmos 25 g e 200 mg de sódio, mais 100 mg de cafeína). No calor, evitar o C (só 100 mg de sódio).
+- **Controle:** pesar-se sem roupa antes e depois de alguns longões. A meta é perder **< 2-3% do peso** (< ~1,6-2,4 kg). Perder menos peso do que bebeu indica excesso de água.
+- **Sinais de sódio insuficiente:** cãibras no fim, dor de cabeça, náusea, mãos inchadas depois do treino, marcas brancas de sal na roupa. Se aparecerem de forma recorrente, reavaliar se vale incluir uma fonte extra de sódio.
+- **Maratona de Porto Alegre:** **não transpor estes números para a prova.** Ajustar para clima ameno ou frio depois de repetir o teste de suor numa manhã fresca (abril/maio).
