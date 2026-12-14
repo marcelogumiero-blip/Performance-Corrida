@@ -98,8 +98,7 @@ Registrar o resultado como atualização desta seção quando o teste for feito.
 
 **Teste 1, em 14/12/2026 (calor):** treino *Tempo · 60 min* em José Bonifácio, 11,16 km a 5:23/km, FC média 150 bpm, ~28°C no sensor do relógio, fim de tarde ([atividade](https://www.tredict.com/app/training/activity/carb3JXfm5BDBEcdCeszdp)).
 - Peso antes: **83,0 kg** · peso depois: **81,0 kg** (balança Garmin). Sem ingerir líquido e sem urinar no intervalo.
-- Perda: **2,0 kg = 2,4% do peso corporal em 1 h**, o que dá uma **taxa de suor de ~2,0 l/h**. Se for considerada a janela inteira entre as duas pesagens (~1h20, que inclui o pré e o pós-treino parados), fica em ~1,5 l/h. A faixa realista é de **1,5-2,0 l/h em calor**, uma taxa alta.
-- Ressalvas: balança de bioimpedância (±0,1-0,2 kg). Se a pesagem foi com roupa, o suor retido na roupa faz a perda real ser um pouco maior.
+- Perda: **2,0 kg = 2,4% do peso corporal em 1 h**, o que dá uma **taxa de suor de ~2,0 l/h no calor**. As pesagens foram sem roupa. O intervalo extra entre as pesagens e o treino (trocar de roupa) é irrelevante, segundo o atleta.
 - Consequências:
   - **Longões no verão:** a meta genérica de 500-750 ml/h repõe só 25-50% da perda. Em treinos acima de 75 min no calor, beber **750-1.000 ml/h**, conforme a tolerância, e nunca mais do que a taxa de suor. O objetivo é terminar perdendo menos de ~2-3% do peso (~1,6-2,4 kg). Pesar-se antes e depois de alguns longões para conferir.
   - **Sódio:** com ~2 l/h de suor, a perda de sódio provavelmente passa de 1 g/h (a concentração no suor varia de ~0,2 a 2 g/l de pessoa para pessoa). Os géis dão 300-500 mg/h. Nos longões de 2h ou mais no calor, considerar 300-500 mg/h extras de sódio (cápsula de sal ou isotônico), testando a tolerância. Marcas brancas de sal no boné ou na roupa indicam suor salgado e reforçam essa necessidade.

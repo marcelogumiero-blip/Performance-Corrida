@@ -62,7 +62,7 @@ Com a dose pré-prova opcional (Gel A), some +25 g de carboidrato e +200 mg de s
 - **Nunca estrear em prova.** Testar este cronograma completo (tempos, produto, quantidade) em pelo menos 2 longões de 30+ km do próximo ciclo, subindo gradualmente a partir da taxa já usada até confirmar tolerância gástrica a ~88 g/h no ritmo real de prova.
 - Acompanhar cada gel com 100-150 ml de água em goles — não um copo de uma vez.
 - Se houver isotônico no percurso, contar seu carboidrato e sódio dentro das metas acima para não dobrar a dose.
-- ~~Rodar o protocolo de taxa de suor~~ **1º teste feito em 14/12/2026: ~1,5-2,0 l/h no calor (~28°C)**, ver o README. Falta repetir em condição amena/fria, parecida com Porto Alegre em junho, para fechar a meta de ml/h da maratona.
+- ~~Rodar o protocolo de taxa de suor~~ **1º teste feito em 14/12/2026: ~2,0 l/h no calor (~28°C)**, ver o README. Falta repetir em condição amena/fria, parecida com Porto Alegre em junho, para fechar a meta de ml/h da maratona.
 - O Gel F (40 g carbo / 100 mg sódio / 100 mg cafeína) não é usado neste cronograma, mas é uma alternativa direta ao Gel D caso se queira introduzir uma 4ª dose de cafeína ou uma dose maior de carboidrato em algum ponto cafeinado — ficaria em 400 mg de cafeína total (4,8 mg/kg), ainda dentro do teto.
 
 ## Planos para provas mais curtas (10K, 15K, 21K)
@@ -131,3 +131,18 @@ Abaixo de 60 min não há necessidade fisiológica de carboidrato durante a prov
 - ~~Validar a tolerância a gel em ritmo de limiar~~ **Validado em 25/11/2026:** Gel D (40 g de carbo) tomado durante um tiro de 45 s em ritmo forte (4:32-4:48/km), no fim do bloco 2 de um fartlek, com água na recuperação seguinte. Treino quente, úmido e com garoa. Nenhum desconforto, e boa sensação no bloco 3 (6× 3 min a 4:19-4:31/km). Falta confirmar em prova, no 15K.
 - **Diretriz de longões (20/11/2026):** o atleta já tolera 80-100 g/h. Nos longões de 75 min ou mais, manter **80-90 g/h** para conservar a adaptação intestinal, sem cafeína. A progressão até a maratona passa a ser por intensidade (taxa cheia nos blocos em ritmo de prova), sódio (teste de taxa de suor) e cafeína (só em 2-3 simulações perto da prova).
 - Depois do 15K e do 21K preparatórios, recalibrar os paces de referência com os resultados reais e registrar cada prova em `provas/`.
+
+## Sódio nos treinos de verão (definido em 14/12/2026, após o teste de suor)
+
+Taxa de suor medida: **~2,0 l/h a ~28°C**. A concentração de sódio no suor varia de ~0,2 a 2 g/l entre pessoas, então a perda provável é de ~1-2 g/h. Não é preciso repor tudo durante o treino: a meta é cobrir **~50-60% da perda**, o que dá **~800-1.000 mg de sódio por hora** nos treinos longos no calor.
+
+| Treino (no calor, ≥ 25°C) | Água | Sódio total/h | Como chegar lá |
+|---|---|---|---|
+| < 75 min | à vontade, ~500 ml | — | Sem gel e sem sódio extra. Refeição salgada depois |
+| 75-120 min | 750-1.000 ml/h | ~600-800 mg/h | Géis **E** (300 mg) no lugar do D em todas as doses, mais 1 cápsula de sal ou água com pastilha de eletrólito na garrafa |
+| ≥ 2h | 750-1.000 ml/h | ~800-1.000 mg/h | Cronograma de géis com E onde houver D, mais **~400-500 mg/h extras** (cápsulas ou isotônico) |
+
+- **Progressão:** começar com ~300 mg/h extras num treino de 75-120 min. Se não houver desconforto gástrico nem sede excessiva, subir para o alvo cheio nos longões de 2h ou mais.
+- **Controle:** pesar-se sem roupa antes e depois de alguns longões. A meta é terminar com perda **< 2-3% do peso** (< ~1,6-2,4 kg). Perder **menos peso do que bebeu** indica excesso de água, e aí é preciso reduzir.
+- **Sinais de sódio baixo:** cãibras no fim, dor de cabeça, náusea ou inchaço nas mãos depois do treino. Se aparecerem, reveja a dose (e a água).
+- **Maratona de Porto Alegre:** **não transpor estes números para a prova.** A taxa de suor em clima ameno ou frio deve ser bem menor. Repetir o teste numa manhã fresca (abril/maio) antes de definir o sódio da prova.
