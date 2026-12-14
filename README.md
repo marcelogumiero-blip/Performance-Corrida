@@ -84,7 +84,7 @@ Definida em 24/09/2026, com base no posicionamento conjunto ACSM/Dietitians of C
 
 **Pendente:** testar dose e timing de cafeína (pré-prova + gel cafeinado nos pontos sugeridos) em pelo menos 1-2 longões do próximo ciclo, junto com o teste do protocolo de carboidrato, antes de aplicar na próxima maratona-alvo.
 
-### Protocolo de teste de taxa de suor (pendente — a rodar quando os longões normais retomarem)
+### Protocolo de teste de taxa de suor (1º teste feito em 14/12/2026; falta repetir no frio)
 
 Os próximos ~21 dias são de recuperação pós-maratona (sem longões). Assim que o volume normal de treino for retomado, rodar este teste para substituir a estimativa genérica de água por um número individualizado:
 
@@ -95,6 +95,15 @@ Os próximos ~21 dias são de recuperação pós-maratona (sem longões). Assim 
 5. Repetir em pelo menos 2 condições de temperatura/umidade diferentes, já que a taxa varia com o clima — usar a leitura mais próxima das condições esperadas na próxima maratona-alvo para calibrar a meta de ml/h.
 
 Registrar o resultado como atualização desta seção quando o teste for feito.
+
+**Teste 1, em 14/12/2026 (calor):** treino *Tempo · 60 min* em José Bonifácio, 11,16 km a 5:23/km, FC média 150 bpm, ~28°C no sensor do relógio, fim de tarde ([atividade](https://www.tredict.com/app/training/activity/carb3JXfm5BDBEcdCeszdp)).
+- Peso antes: **83,0 kg** · peso depois: **81,0 kg** (balança Garmin). Sem ingerir líquido e sem urinar no intervalo.
+- Perda: **2,0 kg = 2,4% do peso corporal em 1 h**, o que dá uma **taxa de suor de ~2,0 l/h**. Se for considerada a janela inteira entre as duas pesagens (~1h20, que inclui o pré e o pós-treino parados), fica em ~1,5 l/h. A faixa realista é de **1,5-2,0 l/h em calor**, uma taxa alta.
+- Ressalvas: balança de bioimpedância (±0,1-0,2 kg). Se a pesagem foi com roupa, o suor retido na roupa faz a perda real ser um pouco maior.
+- Consequências:
+  - **Longões no verão:** a meta genérica de 500-750 ml/h repõe só 25-50% da perda. Em treinos acima de 75 min no calor, beber **750-1.000 ml/h**, conforme a tolerância, e nunca mais do que a taxa de suor. O objetivo é terminar perdendo menos de ~2-3% do peso (~1,6-2,4 kg). Pesar-se antes e depois de alguns longões para conferir.
+  - **Sódio:** com ~2 l/h de suor, a perda de sódio provavelmente passa de 1 g/h (a concentração no suor varia de ~0,2 a 2 g/l de pessoa para pessoa). Os géis dão 300-500 mg/h. Nos longões de 2h ou mais no calor, considerar 300-500 mg/h extras de sódio (cápsula de sal ou isotônico), testando a tolerância. Marcas brancas de sal no boné ou na roupa indicam suor salgado e reforçam essa necessidade.
+  - **Maratona de Porto Alegre (5/jun/2027):** a previsão é de clima ameno ou frio, e a taxa de suor deve ser bem menor que a de hoje. **Falta repetir o teste numa manhã fresca** (abril/maio) para calibrar a meta de ml/h da prova.
 
 **Atualização de 15/11/2026 (dados de prova):** a FC máxima observada em prova foi de 186 bpm (Buenos Aires, 20/09) e 185 bpm (10K de Rio Preto, 15/11), acima dos 184 do teste e dos 179 bpm cadastrados como hrMax no Tredict. Por isso o Tredict superestima o tempo em Z5. Recomenda-se atualizar a hrMax no Tredict para ~186 bpm. Já a FC média de 168 bpm sustentada por ~46 min no 10K confirma o LTHR de 168 bpm configurado no Tredict.
 

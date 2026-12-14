@@ -62,7 +62,7 @@ Com a dose pré-prova opcional (Gel A), some +25 g de carboidrato e +200 mg de s
 - **Nunca estrear em prova.** Testar este cronograma completo (tempos, produto, quantidade) em pelo menos 2 longões de 30+ km do próximo ciclo, subindo gradualmente a partir da taxa já usada até confirmar tolerância gástrica a ~88 g/h no ritmo real de prova.
 - Acompanhar cada gel com 100-150 ml de água em goles — não um copo de uma vez.
 - Se houver isotônico no percurso, contar seu carboidrato e sódio dentro das metas acima para não dobrar a dose.
-- Rodar o protocolo de taxa de suor (já descrito no README) antes da próxima maratona-alvo, para substituir a meta genérica de água por um número individualizado.
+- ~~Rodar o protocolo de taxa de suor~~ **1º teste feito em 14/12/2026: ~1,5-2,0 l/h no calor (~28°C)**, ver o README. Falta repetir em condição amena/fria, parecida com Porto Alegre em junho, para fechar a meta de ml/h da maratona.
 - O Gel F (40 g carbo / 100 mg sódio / 100 mg cafeína) não é usado neste cronograma, mas é uma alternativa direta ao Gel D caso se queira introduzir uma 4ª dose de cafeína ou uma dose maior de carboidrato em algum ponto cafeinado — ficaria em 400 mg de cafeína total (4,8 mg/kg), ainda dentro do teto.
 
 ## Planos para provas mais curtas (10K, 15K, 21K)
